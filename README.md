@@ -29,11 +29,23 @@ security boundaries, and reproducible local setup.
 | [conductor](https://github.com/yksanjo/conductor) | CLI, web cockpit, and MCP server for live coding-agent sessions | Zero dependencies · full test suite |
 | [gmem](https://github.com/yksanjo/gmem) | Persistent project memory for Solana agents over MCP | TypeScript · SQLite · schema versions |
 
+## Agent Reliability Toolkit
+
+A growing set of small, offline, zero-dependency Python tools for checking what agents did — and what they're allowed to do. Each one reads a recorded trace, manifest or plan, never calls a model, and does one job.
+
+| Area | Tools |
+| --- | --- |
+| Security & authority | [agent-injection-scan](https://github.com/yksanjo/agent-injection-scan) · [agent-memory-scan](https://github.com/yksanjo/agent-memory-scan) · [agent-mcp-audit](https://github.com/yksanjo/agent-mcp-audit) · [agent-dep-audit](https://github.com/yksanjo/agent-dep-audit) · [agent-permission-lint](https://github.com/yksanjo/agent-permission-lint) · [agent-delegation-check](https://github.com/yksanjo/agent-delegation-check) · [agent-cap-token](https://github.com/yksanjo/agent-cap-token) · [agent-egress-check](https://github.com/yksanjo/agent-egress-check) · [agent-pii-check](https://github.com/yksanjo/agent-pii-check) |
+| Approval & evidence | [action-boundary](https://github.com/yksanjo/action-boundary) · [agent-approval-audit](https://github.com/yksanjo/agent-approval-audit) · [agent-evidence-check](https://github.com/yksanjo/agent-evidence-check) · [agent-receipt-verify](https://github.com/yksanjo/agent-receipt-verify) · [agent-effect-check](https://github.com/yksanjo/agent-effect-check) · [agent-citation-check](https://github.com/yksanjo/agent-citation-check) |
+| Reliability | [agent-idempotency-guard](https://github.com/yksanjo/agent-idempotency-guard) · [agent-operation-ledger](https://github.com/yksanjo/agent-operation-ledger) · [agent-retry-audit](https://github.com/yksanjo/agent-retry-audit) · [agent-fallback-chain](https://github.com/yksanjo/agent-fallback-chain) · [agent-loop-watch](https://github.com/yksanjo/agent-loop-watch) · [agent-budget-guard](https://github.com/yksanjo/agent-budget-guard) · [agent-context-budget](https://github.com/yksanjo/agent-context-budget) |
+| Traces, plans & contracts | [agent-span](https://github.com/yksanjo/agent-span) · [agent-trace-check](https://github.com/yksanjo/agent-trace-check) · [agent-plan-lint](https://github.com/yksanjo/agent-plan-lint) · [agent-tool-diff](https://github.com/yksanjo/agent-tool-diff) · [agent-contract-check](https://github.com/yksanjo/agent-contract-check) · [agent-handoff-check](https://github.com/yksanjo/agent-handoff-check) · [agent-eval-check](https://github.com/yksanjo/agent-eval-check) · [agent-novelty-check](https://github.com/yksanjo/agent-novelty-check) |
+
 ## Current Focus
 
 - **Agent operations:** observability and control for parallel coding agents
 - **MCP infrastructure:** discovery, orchestration, and durable project memory
 - **Secure execution:** bounded authority for agents that can move assets
+- **Agent reliability:** offline auditors for traces, permissions, retries and evidence
 - **Open-source economics:** practical alternatives to expensive AI tooling
 
 ## Engineering Principles
