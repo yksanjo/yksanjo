@@ -23,6 +23,7 @@ Available for contract work on real-time audio and streaming infrastructure in R
 
 ## Agents and developer tools
 
+- [conductor](https://github.com/yksanjo/conductor): stop Claude Code agents before they deploy, send, delete or spend. A model-free PreToolUse gate (`conductor gate install`), plus an optional cockpit for watching every window
 - [deepseek-code](https://github.com/yksanjo/deepseek-code): open-source AI coding assistant CLI powered by DeepSeek-V3, a low-cost alternative to proprietary coding agents
 - [pocketshell](https://github.com/yksanjo/pocketshell): private peer-to-peer terminal from your phone to your computer (Rust + iroh)
 - [agent-guard](https://github.com/yksanjo/agent-guard): guardrails for AI agents, 30 offline checks and primitives in stdlib-only Python with 675 tests. Idempotency keys so retries never repeat side effects, circuit-breaker provider fallback, egress redaction, run budgets, tracing, and audits of recorded traces for loops, unapproved calls, PII and prompt injection
