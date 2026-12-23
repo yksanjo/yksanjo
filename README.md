@@ -25,12 +25,7 @@ Available for contract work on real-time audio and streaming infrastructure in R
 
 - [deepseek-code](https://github.com/yksanjo/deepseek-code): open-source AI coding assistant CLI powered by DeepSeek-V3, a low-cost alternative to proprietary coding agents
 - [pocketshell](https://github.com/yksanjo/pocketshell): private peer-to-peer terminal from your phone to your computer (Rust + iroh)
-- Agent reliability, stdlib-only Python:
-  [agent-guard](https://github.com/yksanjo/agent-guard) (idempotency keys so retries never repeat side effects, plus run budgets),
-  [agent-fallback-chain](https://github.com/yksanjo/agent-fallback-chain) (circuit-breaker provider fallback),
-  [agent-egress-check](https://github.com/yksanjo/agent-egress-check) (block or redact outbound data),
-  [agent-span](https://github.com/yksanjo/agent-span) (tracing for agent runs),
-  [agent-novelty-check](https://github.com/yksanjo/agent-novelty-check) (keep only new findings)
+- [agent-guard](https://github.com/yksanjo/agent-guard): guardrails for AI agents, 30 offline checks and primitives in stdlib-only Python with 675 tests. Idempotency keys so retries never repeat side effects, circuit-breaker provider fallback, egress redaction, run budgets, tracing, and audits of recorded traces for loops, unapproved calls, PII and prompt injection
 
 ## How I build
 
