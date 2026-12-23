@@ -14,6 +14,10 @@ Available for contract work on real-time audio and streaming infrastructure in R
 - [iroh-stem-sync](https://github.com/yksanjo/iroh-stem-sync): sync audio stems between machines over iroh
 - [pocket-looper](https://github.com/yksanjo/pocket-looper): five-track loop station in one HTML file, no build, no dependencies
 
+## The music business, playable
+
+- [music-biz-games](https://github.com/yksanjo/music-biz-games): five short browser games about how the business works: royalty splits, sync briefs, IP scouting, running a label, brand deals. [Play them](https://yksanjo.github.io/music-biz-games/)
+
 ## AI pipelines, in Rust
 
 - [tally](https://github.com/yksanjo/tally): fast, cached LLM evals with run diffs
